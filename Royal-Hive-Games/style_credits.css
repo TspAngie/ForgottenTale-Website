@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@200;300;400&display=swap');
+
+
+* {
+    font-family: Asimovian, Arial, sans-serif;
+    box-sizing: border-box;
+}
+:root {
+    --main-bg: white;
+}
+
+.credits_text p {
+  font-family: 'Exo 2', serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+/*---- INITIAL VALUES----*/
+body {
+    background-color: rgb(252, 230, 202);
+    margin: 0 10%;
+    font-size: 14px;
+}
+
+section {
+    border: 0.22rem solid azure;
+    padding: 2rem;
+    background-color: rgb(247, 238, 200);
+    box-shadow: 0.25rem 0.33rem 0.33rem 0.2rem grey;
+    margin-top: 3rem;
+}
+
+h1 {
+    font-size: 3rem;
+    color: rgb(46, 10, 79);
+    padding-right: 2rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: brown;
+    padding-right: 2rem;
+}
+
+p {
+    font-size: 1.1rem;
+    color: rgb(4, 39, 27);
+    margin-top: 0;
+    padding-right: 2rem;
+}
+
+/*----CONTAINER----*/
+
+.container {
+    display: flex;
+    background-color: rgb(247, 238, 200);
+}
+
+
+/*----HEADER----*/
+#header{
+    display: grid;
+    margin: 10px 0;
+    width: 100%;
+   }
+
+#hero_img{
+    width: 100%;
+    height: auto;
+    max-width: 100vw;
+    max-height: 100vh;
+    margin: auto;
+}
+
+/*----NAVIGATION BAR----*/
+
+#navbar {
+  background-color: rgb(104, 63, 63);
+  overflow: hidden;
+}
+
+/* Horizontal list items */
+#navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Float list items left */
+#navbar li {
+  float: left;
+  position: relative; /* required for dropdown */
+}
+
+/* Navbar links */
+#navbar li a, .dropbtn {
+  display: block;
+  color: rgb(252, 230, 202);
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+/* Hover effect for links */
+#navbar li a:hover, .dropdown:hover .dropbtn {
+  background-color: rgb(212, 128, 18);
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: rgb(252, 230, 202);
+  min-width: 160px;
+  z-index: 1;
+}
+
+.homeicon {
+ width: 20px;
+ height: auto;
+ margin-right: 8px;
+ vertical-align: middle;
+}
+
+/*----CREDITS----*/
+
+.credits {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3rem;
+  margin-bottom: 1rem;
+}
+
+.title-container h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  flex: 1;
+}
+
+.logogif {
+  width: 180px;
+  height: auto;
+  margin-top: 2rem;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .title-container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .title-container h1 {
+    font-size: 1.5rem;
+    width: 100%;
+  }
+
+  .logogif{
+    width: 60px;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .title-container h1 {
+    font-size: 1.2rem;
+  }
+
+  .logogif {
+    width: 50px;
+  }
+}
+.credits_text p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.final-line {
+  color: rgb(46, 10, 79);
+  margin-top: 2rem;
+  font-weight: 200;
+  font-size: 0.9rem;
+  text-align: center;
+  font-style: italic;
+}
+
+.copyright {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  margin-left: 1.5rem;
+  margin-top: -6.5rem;
+  margin-bottom: 1rem;
+  margin-left: 15rem;
+}
+
+@media (max-width: 768px) {
+  .subtitle {
+    font-size: 1.2rem;
+    margin-left: 1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .subtitle {
+    font-size: 1rem;
+    margin-left: 0.5rem;
+    text-align: center;
+  }
+}
+
+
+
+/*----FOOTER----*/
+footer {
+    background-color: rgb(104, 63, 63);
+    margin-top: 5rem;
+    height: 1.75rem;
+    position: absolute;
+    width: 100%;
+    left: 0;
+}
+
+/*----SCROLL UP BEE----*/
+
+.iconbutton{
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  right: 3%;
+  bottom: 9%;
+  cursor: pointer;
+  }
+
+footer p { color: azure; position: absolute; margin-top: 0.1rem; }
