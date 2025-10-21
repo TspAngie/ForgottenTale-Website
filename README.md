@@ -14,7 +14,7 @@ Welcome, traveler, to the official website repository for *Forgotten Tale – Th
 
 ## 🛠️ Tech & Tools
 
-- **HTML5 + CSS3** – Medieval-themed responsive web design
+- **HTML5 + CSS** – Medieval-themed responsive web design
 - **JavaScript** – Interactive elements and scroll-up magic
 - **RPG Maker MV** – Game engine for the main title
 - **Custom Assets** – Parchment textures, fantasy icons, and original artwork
